@@ -25,7 +25,7 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.015em;line-height:1.12}
 h2{font-size:clamp(1.7rem,3.4vw,2.35rem)}
 h3{font-size:1.12rem}
 p{margin:0}
-.wrap{width:min(1480px,100% - 48px);margin-inline:auto}
+.wrap{width:min(1320px,100% - 96px);margin-inline:auto}
 section{padding:64px 0}
 .mono{font-family:"IBM Plex Mono",monospace;font-size:.82rem;letter-spacing:.02em}
 .sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;margin-bottom:34px}
@@ -213,7 +213,7 @@ footer.site a:hover{color:var(--ink);text-decoration:underline}
   .serve-list{grid-template-columns:1fr 1fr}
   .amc-row{grid-template-columns:1fr 1fr}
   .amc-row ul{grid-column:1/-1}
-  nav.links{display:none;position:absolute;top:100%;left:-24px;right:-24px;background:var(--bg);flex-direction:column;padding:8px 24px 16px;border-bottom:1px solid var(--line)}
+  nav.links{display:none;position:absolute;top:100%;left:-48px;right:-48px;background:var(--bg);flex-direction:column;padding:8px 48px 16px;border-bottom:1px solid var(--line)}
   nav.links.open{display:flex}
   nav.links a{border-bottom:1px solid var(--line)}
   .burger{display:grid;place-items:center}
@@ -221,6 +221,7 @@ footer.site a:hover{color:var(--ink);text-decoration:underline}
 }
 @media(max-width:620px){
   .wrap{width:calc(100% - 32px)}
+  nav.links{left:-16px;right:-16px;padding-inline:16px}
   section{padding:48px 0}
   .hero{padding-top:36px}
   .svc-row{grid-template-columns:40px 1fr}
